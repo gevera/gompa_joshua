@@ -1,7 +1,6 @@
 <script lang="ts">
   import "./layout.css";
   import { page } from "$app/state";
-  import favicon from "#lib/assets/favicon.svg";
   import { SITE_URL, DEFAULT_META } from "#lib/seo.js";
 
   let { children } = $props();
@@ -70,7 +69,7 @@
   <meta name="twitter:title" content={seo.title} />
   <meta name="twitter:description" content={seo.description} />
   <meta name="twitter:image" content={seo.ogImage} />
-  <link rel="icon" href={favicon} />
+  <link rel="icon" href="/favicon.png" type="image/png" />
 </svelte:head>
 {#if $showModal}
   <Modal />
